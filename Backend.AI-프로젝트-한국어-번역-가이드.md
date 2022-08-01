@@ -25,7 +25,7 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 
 - `git swtich -c docs/<my-branch-name>`
 
-4. docs/locales/ko/LC_MESSAGES/ 경로 아래에 있는 .po 파일들 중 하나 혹은 다수의 파일에 한국어 번역을 추가합니다.
+4. docs/locales/ko/LC_MESSAGES/ 경로 아래에 있는 .po 파일들 중 하나 혹은 다수의 파일에 한국어 번역을 추가합니다. 번역 결과는 [직접 빌드](빌드)하여 확인할 수 있습니다.
 - Before
 <img width="614" alt="스크린샷 2022-08-01 오후 2 37 11" src="https://user-images.githubusercontent.com/44239739/182079367-0740b98f-c6e4-4d14-b4e9-a9d7a914170b.png">
 
@@ -42,5 +42,8 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 ## 주의!!
 - `force push`를 하면 안됩니다.
 - 하나의 branch에서 많은 branch가 생성되므로, `git pull`혹은 `git fetch`, `git merge`를 수시로 해줘서 local branch를 항상 최신화하는 것이 좋습니다.
+
+## 빌드
+- https://github.com/lablup/backend.ai/blob/main/docs/README.md 이 문서를 참고하여 수정된 파일을 바탕으로 직접 html을 빌드하여 미리 번역 결과를 확인해보실 수 있습니다.
 
 이와 같은 기여가 어떻게 번역된 문서로 바뀌는지 기술적으로 궁금하신 분들은 [translation-shpinx 문서](https://docs.readthedocs.io/en/stable/guides/manage-translations-sphinx.html)를 참고하시면 됩니다.
