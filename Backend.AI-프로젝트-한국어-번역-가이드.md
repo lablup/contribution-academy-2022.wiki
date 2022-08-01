@@ -38,6 +38,6 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 
 ## 주의!!
 - `force push`를 하면 안됩니다.
-- 하나의 branch에서 많은 분들이 작업하게 되므로, `git pull`혹은 `git fetch`, `git merge`를 수시로 해줘서 local branch를 항상 최신화하는 것이 좋습니다.
+- 하나의 branch에서 많은 branch가 생성되므로, `git pull`혹은 `git fetch`, `git merge`를 수시로 해줘서 local branch를 항상 최신화하는 것이 좋습니다.
 
 이와 같은 기여가 어떻게 번역된 문서로 바뀌는지 기술적으로 궁금하신 분들은 [translation-shpinx 문서](https://docs.readthedocs.io/en/stable/guides/manage-translations-sphinx.html)를 참고하시면 됩니다.
