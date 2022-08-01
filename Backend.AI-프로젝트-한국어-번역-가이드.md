@@ -32,6 +32,7 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 5. 파일을 저장하고, commit까지 작성합니다. commit 메시지는 [블로그](https://blog.lablup.com/posts/2021/07/05/backendai-contribution-guide/#pull-request-작성-요령)에서 나와있는대로, [conventional commit 스타일](https://www.conventionalcommits.org/en/v1.0.0/)을 따릅니다. 이 branch의 commit은 모두 한국어 번역이므로 어떤 파일을 번역했는지 간략하게 추가해주셔도 좋습니다.
 6. commit을 작성한 뒤 push 합니다.
 7. https://github.com/lablup/backend.ai/pulls 에서 PR을 작성합니다.
+
 🚨반드시 **docs**, **skip:changelog**, **skip:ci** label을 추가해주세요!
 
 - https://github.com/lablup/backend.ai/pull/618 을 참고하실 수 있습니다.
