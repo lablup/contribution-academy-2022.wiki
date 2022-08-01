@@ -7,7 +7,9 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 
 <img width="346" alt="스크린샷 2022-08-01 오후 2 14 58" src="https://user-images.githubusercontent.com/44239739/182077053-b8f39c0f-98b7-40bf-8277-220569096d64.png">
 
-만약 username과 email이 없다면 `git config --local user.name "My Name"`, `git config --local user.email myemail@example.com` 로 설정하실 수 있습니다.
+만약 username과 email이 없다면 
+- `git config --local user.name "My Name"`
+- `git config --local user.email myemail@example.com` 로 설정하실 수 있습니다.
 `git config`에 대해 좀 더 자세히 보고싶으시면 [git-scm.com](https://git-scm.com/book/ko/v2/시작하기-Git-최초-설정)을 확인하시면 됩니다.
 
 
