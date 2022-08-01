@@ -3,8 +3,11 @@
 
 Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 설정되어있는지 확인합니다.
 `--local` 옵션과 `--global` 옵션을 추가하여 로컬 설정, 글로벌 설정을 나눠서 확인할 수 있습니다.
+
+- Enter command
 <img width="499" alt="image" src="https://user-images.githubusercontent.com/44239739/182076190-c020ece6-b378-4963-b12c-df64d6e28623.png">
 
+- Listed configs
 <img width="346" alt="스크린샷 2022-08-01 오후 2 14 58" src="https://user-images.githubusercontent.com/44239739/182077053-b8f39c0f-98b7-40bf-8277-220569096d64.png">
 
 만약 username과 email이 없다면
