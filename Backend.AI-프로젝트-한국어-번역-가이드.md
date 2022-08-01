@@ -10,7 +10,7 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 만약 username과 email이 없다면 `git config --local user.name "My Name"`, `git config --local user.email myemail@example.com` 로 설정하실 수 있습니다.
 `git config`에 대해 좀 더 자세히 보고싶으시면 [git-scm.com](https://git-scm.com/book/ko/v2/시작하기-Git-최초-설정)을 확인하시면 됩니다.
 
----
+
 ## 기여하기
 1. `git fetch`로 원격 저장소의 branch를 업데이트합니다.
 2. `git swtich docs/2022-ossca-translation-base`로 한국어 번역 branch로 switch 합니다.
