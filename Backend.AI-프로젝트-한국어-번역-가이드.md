@@ -33,8 +33,7 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 6. commit을 작성한 뒤 push 합니다.
 7. https://github.com/lablup/backend.ai/pulls 에서 PR을 작성합니다.
 
-🚨반드시 **docs**, **skip:changelog**, **skip:ci** label을 추가해주세요!
-
+- 🚨반드시 **docs**, **skip:changelog**, **skip:ci** label을 추가해주세요!
 - https://github.com/lablup/backend.ai/pull/618 을 참고하실 수 있습니다.
 
 ## 주의!!
