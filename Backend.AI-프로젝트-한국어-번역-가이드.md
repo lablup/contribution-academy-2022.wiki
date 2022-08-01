@@ -18,15 +18,23 @@ Backend.AI 디렉토리에서 `git config -l` 명령어로 username과 email이 
 ## 기여하기
 1. `git fetch`로 원격 저장소의 branch를 업데이트합니다.
 2. `git swtich docs/2022-ossca-translation-base`로 한국어 번역 branch로 switch 합니다.
-3. docs/locales/ko/LC_MESSAGES/ 경로 아래에 있는 .po 파일들 중 하나 혹은 다수의 파일에 한국어 번역을 추가합니다.
+3. docs/2022-ossca-translation-base branch에서 새로운 branch를 생성합니다.
+
+- `git swtich -c docs/<my-branch-name>`
+
+4. docs/locales/ko/LC_MESSAGES/ 경로 아래에 있는 .po 파일들 중 하나 혹은 다수의 파일에 한국어 번역을 추가합니다.
 - Before
 <img width="614" alt="스크린샷 2022-08-01 오후 2 37 11" src="https://user-images.githubusercontent.com/44239739/182079367-0740b98f-c6e4-4d14-b4e9-a9d7a914170b.png">
 
 - After
 <img width="613" alt="스크린샷 2022-08-01 오후 2 37 28" src="https://user-images.githubusercontent.com/44239739/182079407-d6f74828-841b-470e-bd4e-0904eecee320.png">
 
-4. 파일을 저장하고, commit까지 작성합니다. commit 메시지는 [블로그](https://blog.lablup.com/posts/2021/07/05/backendai-contribution-guide/#pull-request-작성-요령)에서 나와있는대로, [conventional commit 스타일](https://www.conventionalcommits.org/en/v1.0.0/)을 따릅니다. 이 branch의 commit은 모두 한국어 번역이므로 어떤 파일을 번역했는지 간략하게 추가해주셔도 좋습니다.
-5. commit을 작성하고 push 합니다. https://github.com/lablup/backend.ai/pull/618에서 push된 commit을 확인할 수 있습니다.
+5. 파일을 저장하고, commit까지 작성합니다. commit 메시지는 [블로그](https://blog.lablup.com/posts/2021/07/05/backendai-contribution-guide/#pull-request-작성-요령)에서 나와있는대로, [conventional commit 스타일](https://www.conventionalcommits.org/en/v1.0.0/)을 따릅니다. 이 branch의 commit은 모두 한국어 번역이므로 어떤 파일을 번역했는지 간략하게 추가해주셔도 좋습니다.
+6. commit을 작성한 뒤 push 합니다.
+7. https://github.com/lablup/backend.ai/pulls 에서 PR을 작성합니다.
+🚨반드시 **docs**, **skip:changelog**, **skip:ci** label을 추가해주세요!
+
+- https://github.com/lablup/backend.ai/pull/618 을 참고하실 수 있습니다.
 
 ## 주의!!
 - `force push`를 하면 안됩니다.
